@@ -1,0 +1,29 @@
+# Залежності
+node_modules/
+.pnp
+.pnp.js
+
+# Збірки Android / iOS
+android/app/build/
+ios/Pods/
+ios/build/
+*.apk
+*.aab
+*.ipa
+
+# Логи та кеш
+npm-debug.log*
+yarn-error.log*
+.metro-health-check*
+
+# Середовище та секрети
+.env
+.env.local
+*.keystore
+*.jks
+
+# Налаштування IDE та ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
