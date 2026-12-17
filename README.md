@@ -14,6 +14,6 @@
 
 ## Документація проєкту
 - База знань та SWOT-аналіз: Atlassian Confluence[cite: 26].
-- Управління завданнями: Jira / GitHub Issues[cite: 26].
+- Управління завданнями: Jira / GitHub Issues
 
 перевірка роботи
